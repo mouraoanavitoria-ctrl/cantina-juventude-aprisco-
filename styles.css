@@ -1,0 +1,22 @@
+:root{
+  --green: #2e8b57;
+  --bg: #ffffff;
+  --muted: #666;
+  --card: #f7f7f7;
+}
+*{box-sizing:border-box;font-family:Inter, system-ui, Arial, sans-serif}
+body{margin:0;background:var(--bg);color:#111}
+.topbar{display:flex;align-items:center;gap:12px;padding:12px 18px;background:linear-gradient(90deg,var(--green),#3aa76b);color:white}
+#logo{width:56px;height:56px;border-radius:10px;background:white;padding:6px}
+main{padding:18px;max-width:1000px;margin:18px auto}
+.card{background:var(--card);padding:12px;border-radius:8px;margin-bottom:12px}
+.row{display:flex;gap:12px}
+.col{flex:1;min-width:260px}
+.hidden{display:none}
+input,select,button{display:block;width:100%;padding:8px;margin:6px 0;border-radius:6px;border:1px solid #ddd}
+button{background:var(--green);color:white;border:none;cursor:pointer}
+button.secondary{background:#eee;color:#222}
+.muted{color:var(--muted)}
+.small{font-size:12px}
+#cantina-list .item{background:white;padding:8px;border-radius:6px;margin:6px 0;display:flex;justify-content:space-between;align-items:center}
+#prod-list .item{background:white;padding:6px;border-radius:6px;margin:6px 0;display:flex;justify-content:space-between;align-items:center}

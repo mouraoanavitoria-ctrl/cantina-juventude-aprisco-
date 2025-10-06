@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Caixa Juventude Aprisco</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Firebase App (the core Firebase SDK) -->
+  <script type="module">
+    // Firebase will be initialized in app.js after you edit firebaseConfig in that file.
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <img src="logo.png" alt="Logo Juventude Aprisco" id="logo">
+    <h1>Caixa Juventude Aprisco</h1>
+  </header>
+
+  <main id="app">
+    <section id="auth-section" class="card">
+      <h2>Entrar</h2>
+      <input id="email" type="email" placeholder="Email" />
+      <input id="password" type="password" placeholder="Senha" />
+      <button id="btn-login">Entrar</button>
+      <p id="auth-msg" class="muted"></p>
+      <p class="muted small">Se for a primeira vez, peça para a administradora criar seu usuário ou siga o tutorial no README.</p>
+    </section>
+
+    <section id="main-section" class="hidden">
+      <div class="row">
+        <div class="col">
+          <h3>Suas Cantinas</h3>
+          <div id="cantina-list"></div>
+          <button id="btn-new-cantina">➕ Criar nova cantina</button>
+        </div>
+        <div class="col">
+          <h3>Resumo Rápido</h3>
+          <div id="resumo">
+            <p>Total geral: R$ <span id="total-geral">0.00</span></p>
+            <p>Total Pix: R$ <span id="total-pix">0.00</span></p>
+            <p>Total Dinheiro: R$ <span id="total-dinheiro">0.00</span></p>
+          </div>
+
+          <div id="admin-panel" class="card hidden">
+            <h4>Administração</h4>
+            <p class="muted small">Apenas visível para o seu login principal.</p>
+            <input id="new-user-email" placeholder="Email novo usuário" />
+            <input id="new-user-pass" placeholder="Senha" />
+            <button id="btn-create-user">Criar usuário</button>
+            <p id="create-user-msg" class="muted"></p>
+          </div>
+
+        </div>
+      </div>
+
+      <section id="cantina-editor" class="card hidden">
+        <h3 id="cantina-title">Cantina: —</h3>
+        <div class="row">
+          <div class="col">
+            <h4>Produtos</h4>
+            <div id="prod-list"></div>
+            <input id="prod-name" placeholder="Nome do produto" />
+            <input id="prod-price" placeholder="Preço (ex: 5.50)" />
+            <input id="prod-promo" placeholder="Promo (ex: 2x1) — deixe vazio se não houver" />
+            <button id="btn-add-prod">Adicionar produto</button>
+          </div>
+          <div class="col">
+            <h4>Registrar Venda</h4>
+            <select id="sel-prod"></select>
+            <select id="sel-pay">
+              <option value="pix">Pix</option>
+              <option value="dinheiro">Dinheiro</option>
+            </select>
+            <input id="qty" type="number" value="1" min="1" />
+            <button id="btn-register-sale">Registrar Venda</button>
+
+            <h4>Totais da Cantina</h4>
+            <p>Total: R$ <span id="cant-total">0.00</span></p>
+            <p>Pix: R$ <span id="cant-pix">0.00</span></p>
+            <p>Dinheiro: R$ <span id="cant-dinheiro">0.00</span></p>
+            <button id="btn-close-cantina">Voltar</button>
+          </div>
+        </div>
+      </section>
+
+    </section>
+
+    <footer class="muted small">Feito para a Juventude Aprisco • Tema claro (verde)</footer>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
